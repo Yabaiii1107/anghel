@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="utf-8">
+<title>Mga Salitang Bigkas ng Nanginginig na Kamay</title>
+<meta name="claude:search" content="A heaven-themed photo poetry page. Grainy, old-camera style pictures of clouds, gates and stairs carry each poem in big bold text; tapping a picture enlarges it.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{background:#a9c4e8}
+body{margin:0;padding:20px 10px 40px;font-family:Helvetica,Arial,sans-serif;background:linear-gradient(#a9c4e8,#f4ecdb);min-height:100vh}
+main{max-width:760px;margin:0 auto}
+h1,p{text-align:center;font-weight:700;color:#ffc83d;text-shadow:2px 2px 2px #3a2a50,0 0 3px #3a2a50}
+h1{font-size:clamp(24px,6vw,36px);margin:0 0 6px}
+p{margin:0 0 20px}
+.kahon{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+button{container-type:inline-size;display:block;width:100%;min-height:0;padding:0;border:4px solid #fffdf0;background-size:cover;background-position:center;font:inherit;text-align:left;cursor:pointer}
+button span{display:block;aspect-ratio:4/3;padding:4cqw;white-space:pre-line;overflow-wrap:anywhere;overflow:hidden;font-weight:700;font-size:8cqw;line-height:1.2;text-shadow:.6cqw .6cqw .6cqw #000c}
+button:focus-visible{outline:3px solid #3a2a50;outline-offset:2px}
+button[aria-expanded="true"]{grid-column:1/-1}
+button[aria-expanded="true"] span{aspect-ratio:auto;min-height:75cqw;font-size:7cqw}
+button:last-child:nth-child(odd):not([aria-expanded="true"]){grid-column:1/-1;width:calc(50% - 5px);justify-self:center}
+:root{color-scheme:dark}
+html{background:#0b0a18}
+body{background:radial-gradient(ellipse 80% 20rem at 50% 0,#4b4470,transparent),linear-gradient(#16142c,#07060f)}
+button{border-color:#8f7a45;box-shadow:inset 0 0 0 100vmax rgba(12,9,36,.55),0 0 18px rgba(190,175,255,.22)}
+button:focus-visible{outline-color:#efe6c8}
+
+button{box-shadow:inset 0 0 0 100vmax rgba(12,9,36,.18),0 0 18px rgba(190,175,255,.22)}
+button span,button[aria-expanded="true"] span{display:flex;flex-direction:column;padding:6cqw;font-family:Helvetica,"Nimbus Sans",Arial,sans-serif;font-weight:700;font-size:6.4cqw;line-height:1.22;letter-spacing:-.01em;
+
+  text-shadow:-.25cqw 0 rgba(255,40,60,.65),.25cqw 0 rgba(40,110,255,.7),.4cqw .5cqw .8cqw rgba(0,0,0,.85)}
+button[aria-expanded="true"] span{min-height:75cqw;font-size:5.6cqw}
+
+.puti{color:#f1eef8}     
+.krema{color:#fff0cc}    
+.dilaw{color:#ffc83d}    
+.kahel{color:#ff8a5c}     
+.maliwanag{color:#241a45} 
+.maliwanag span,.maliwanag[aria-expanded="true"] span{text-shadow:0 0 1cqw #fff,0 0 2cqw #fff}
+
+.baba span{justify-content:flex-end}
+.taas span{justify-content:flex-start}
+.gitnang-kaliwa span{justify-content:center}
+.ulit span,.ulit[aria-expanded="true"] span{justify-content:center;text-align:center;font-size:5.8cqw;line-height:1.15}
+.ulit b{text-transform:uppercase}
+
+.linya{min-height:1.22em}
+button[aria-expanded="true"] .linya{animation:labas 1.2s ease both;animation-delay:calc(var(--n) * .8s)}   /* .8s = pagitan ng bawat linya */
+@keyframes labas{from{opacity:0;filter:blur(6px)}to{opacity:1;filter:blur(0)}}
+@media (prefers-reduced-motion:reduce){button[aria-expanded="true"] .linya{animation:none}}
+
+.subtitulo span{justify-content:flex-end;text-align:center}
+.kanan span{justify-content:center;text-align:right}
+.sigaw span,.sigaw[aria-expanded="true"] span{justify-content:center;text-transform:uppercase;font-family:Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:9cqw;line-height:1.1}
+.makinilya span,.makinilya[aria-expanded="true"] span{justify-content:flex-start;font-family:"Courier New",Courier,monospace;font-size:5.4cqw;letter-spacing:0}
+
+button[aria-expanded="false"] .linya{display:none}
+button[aria-expanded="false"] span::before{content:attr(data-pamagat)}
+
+h1,main>p,.kahon button span{filter:blur(.7px)}   /* taasan para mas malabo, babaan para mas malinaw */
+</style>
+</head>
+<body>
+<main>
+<h1>Mga Salitang Bigkas ng Nanginginig na Kamay</h1>
+<p>mga tula ni pong para kay dong</p>
+<div class="kahon">
+<button type="button" class="baba puti" aria-expanded="false" style="background-image:url('img1.jpg')"><span data-pamagat="Kung saan">Uusigin nga ba ako
+kung ang sanhi sa aking nagdurugong paa
+ay ang malubak na espaltong dulot ng pagmamahal ko?
+O magiging siraulo ba ako kung tatanawin ko
+ang mga espasyong nais apakan
+ng mga paang ito kasama mo.
+</span></button>
+<button type="button" class="taas dilaw" aria-expanded="false" style="background-image:url('img2.jpg')"><span data-pamagat="Kailaliman ng karimlan">Sa dagitab ng damdamin
+sa gitna ng araw na wala,
+ang liyab ng dibdib 
+sa buwan na hindi na alintana,
+sa kawalan na walang sino man ang nakakaalam
+kung kailan at saan,
+hahanapin ang presensya—
+ang liwanag ng iyong kagandahan sa gitna ng hindi malaman.
+</span></button>
+<button type="button" class="gitnang-kaliwa krema" aria-expanded="false" style="background-image:url('img3.jpg')"><span data-pamagat="Pithaya">Sa tagpo ng bawat landas ng ating pagsasama,
+ang tanging hiling,
+ay mahawakan manlang sana,
+ang iyong kamay na tila may hiwaga.
+</span></button>
+<button type="button" class="ulit puti" aria-expanded="false" style="background-image:url('img4.jpg')"><span data-pamagat="Alapaap">Mananaghili ang mga birhen sa langit
+at masisilaw ang kanilang mga mata
+<b>kung makikita lamang nila</b>
+<b>ang liwanag ng utopya</b>
+sa wangis ng
+<b>nakakabighani mong mukha.</b></span></button>
+<button type="button" class="taas kahel" aria-expanded="false" style="background-image:url('img5.jpg')"><span data-pamagat="Pagpapakasakit">Kung huhusgahan ako ng poong may kapal
+ako ay ipako sa krus ng kalbaryo
+at doon usigin
+ang mga salitang
+sasambitin ng mga
+labing ngalan mo
+ang uulit-ulitin.</span></button>
+<button type="button" class="subtitulo dilaw" aria-expanded="false" style="background-image:url('img6.jpg')"><span data-pamagat="Haring araw">Sa talaan ng mga buhay na nilalagda
+paano magagalak ang araw
+kung hindi darating ang kanyang tanglaw
+kahalintulad ng 
+paano mararating ang rurok ng buhay
+kung walang ikaw.</span></button>
+<button type="button" class="kanan puti" aria-expanded="false" style="background-image:url('img7.jpg')"><span data-pamagat="Lubos">Dalhin ako sa purgatoryo
+at husgahan
+kung perpekto ba ang buhay
+na aking tinirahan
+kung nanaisin man nilang hanapin
+kung saan—naging perpekto ang buhay
+nang mahawakan ko ang iyong kamay.</span></button>
+</div>
+</main>
+<script>
+document.querySelectorAll(".kahon button").forEach(b => b.onclick = () =>
+  b.setAttribute("aria-expanded", b.getAttribute("aria-expanded") !== "true"));
+
+document.querySelectorAll(".kahon button span").forEach(span => {
+  const linya = span.innerHTML.trim().split("\n");
+  span.innerHTML = linya.map((l, n) => `<div class="linya" style="--n:${n}">${l}</div>`).join("");
+});
+</script>
+</body>
+</html>
